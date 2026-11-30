@@ -1,6 +1,4 @@
 <img src="koi/koi.gif" width="256" alt="My koi" />
-
-
 # 💫 About Me:
 🔭 I'm currently working on<br><br>Drone 107 license<br><br>IJCV submission 👀<br><br>Drone Digital Twin<br><br>🌱 I'm currently learning<br><br>Pytorch, TensorFlow, and OpenCV<br><br>NAS and TVM for deep learning<br><br>⚡Fun fact<br>I love to play badminton, read webnovels, and play Yu-Gi-Oh
 
